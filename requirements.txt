@@ -1,0 +1,9 @@
+streamlit
+numpy
+pandas
+plotly
+pillow
+opencv-python-headless
+torch
+# Optional PostgreSQL driver — the app automatically falls back to local SQLite if absent/unset.
+psycopg2-binary
